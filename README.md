@@ -1,1 +1,1 @@
-My First Git Repository - Vedansh
+# My First Repository
